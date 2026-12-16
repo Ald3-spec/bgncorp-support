@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Preview halaman masuk BGNCorp Support System.">
+    <meta name="theme-color" content="#003D38">
+    <title>Masuk · BGN Corp</title>
+    <link rel="icon" type="image/png" href="./app-icon-192.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="./auth.css" rel="stylesheet">
+</head>
+<body>
+<main class="auth-page auth-page-login">
+    <header class="auth-header">
+        <nav class="auth-nav" aria-label="Navigasi akun">
+            <a class="auth-brand" href="./index.html" aria-label="BGNCorp Support System, kembali ke beranda">
+                <img src="./bgn-supergraphic.png" alt="" width="44" height="44">
+                <span>BGNCorp<small>SUPPORT SYSTEM</small></span>
+            </a>
+            <div class="auth-nav-links">
+                <a class="auth-nav-home" href="./index.html">Beranda</a>
+                <a class="is-active" href="./login.html" aria-current="page">Masuk</a>
+                <a href="./member.html">Demo member</a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="auth-layout">
+        <aside class="auth-intro">
+            <div>
+                <span class="auth-intro-label">BGNCORP SUPPORT SYSTEM</span>
+                <h2>Selamat datang kembali.</h2>
+                <p>Masuk untuk mengelola website personal, prospek, dan aktivitas mitra Anda.</p>
+            </div>
+            <div class="auth-intro-art" aria-hidden="true">
+                <div class="auth-intro-orbit"></div>
+                <div class="auth-intro-card">
+                    <img src="./bgn-supergraphic.png" alt="" width="58" height="58">
+                    <span>WEBSITE PERSONAL</span>
+                    <strong>BGNCorp</strong>
+                    <small>Support System</small>
+                </div>
+            </div>
+        </aside>
+
+        <div class="auth-form-column">
+            <section class="auth-card">
+                <span class="auth-kicker">AKUN MITRA · DEMO</span>
+                <h1>Masuk ke akun</h1>
+                <p class="auth-description">Gunakan email atau ID BGNCorp dan kata sandi Anda untuk melanjutkan.</p>
+                <form id="demo-login-form">
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email atau ID BGNCorp</label>
+                        <input id="email" type="text" autocomplete="username" placeholder="nama@email.com" class="form-control">
+                    </div>
+                    <div class="mb-3">
+                        <label for="password" class="form-label">Kata sandi</label>
+                        <input id="password" type="password" autocomplete="current-password" placeholder="Masukkan kata sandi" class="form-control">
+                    </div>
+                    <div class="form-check mb-4">
+                        <input id="remember" type="checkbox" class="form-check-input">
+                        <label for="remember" class="form-check-label">Ingat saya</label>
+                    </div>
+                    <button class="auth-submit" type="submit">Lihat dashboard demo</button>
+                </form>
+                <div class="auth-hint">Ini halaman contoh statis. Data login tidak dikirim atau disimpan. Tombol di atas hanya membuka dashboard demo.</div>
+                <p class="auth-switch">Belum punya akun? <a href="./index.html#cara-bergabung">Pelajari cara bergabung</a></p>
+            </section>
+        </div>
+    </div>
+</main>
+<script>
+    document.getElementById('demo-login-form').addEventListener('submit', (event) => {
+        event.preventDefault();
+        window.location.href = './member.html';
+    });
+</script>
+</body>
+</html>
